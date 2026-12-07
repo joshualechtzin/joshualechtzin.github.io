@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Josh Lechtzin | Typhoon Vulnerability Index</title>
+    <meta name="description" content="Details about my typhoon vulnerability index for Hualien, Taiwan.">
+
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon from https://icons.getbootstrap.com/icons/pin-map-fill/ -->
+    <link rel="icon" type="image/svg+xml" href="images/pin-map-fill.svg">
+  </head>
+
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="site-header">
+      <nav class="nav" aria-label="Main">
+        <a class="nav-brand" href="index.html#home">Josh Lechtzin</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#projects">Portfolio</a></li>
+          <li><a href="index.html#resume">About Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article class="section project-page">
+        <div class="container">
+ 
+        <!-- ========== TITLE BLOCK ========== -->
+        <header class="project-header">
+          <a class="back-link" href="index.html#projects">&larr; All projects</a>
+          <h1 class="project-title">Typhoon Vulnerability Index</h1>
+          <!-- One or two sentences that summarize the whole project -->
+          <p class="lead">
+            A composite index highlighting which parts of Hualien County, Taiwan are most at risk of damage from typhoons.
+          </p>
+        </header>
+ 
+        <!-- ========== DESCRIPTION + FACTS ========== -->
+        <div class="project-layout project-layout-portrait">
+ 
+          <!-- ========== MAIN MAP (the one image that best represents the project) ========== -->
+          <figure class="project-figure project-figure-lead">
+            <a href="images/typhoon/complete_typhoon.jpg" target="_blank" rel="noopener">
+              <img src="images/typhoon/complete_typhoon.jpg" alt="Map of Hualien County, Taiwan, showing the typhoon vulnerability index in classes from low (green) to high 
+              (red).">
+            </a>
+            <figcaption>Final typhoon vulnerability index for Hualien County. Vulnerability is on a scale of 1 (least vulnerable) to 10 (most vulnerable), indicated by a green 
+                to red 0 to 10 ramp.</figcaption>
+          </figure>
+ 
+          <!-- Right column: quick facts first, then the write-up -->
+          <div class="project-main">
+ 
+          <!-- Quick facts and links -->
+          <aside class="project-sidebar" aria-label="Project details">
+            <dl class="fact-list">
+              <div><dt>Course</dt><dd>GIS for Sustainable Development, Clark University</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Location</dt><dd>Hualien County, Taiwan</dd></div>
+              <div><dt>Software</dt><dd>ArcGIS Pro</dd></div>
+            </dl>
+ 
+            <!-- Delete any button you don't need -->
+            <div class="project-links">
+              <a class="button" href="files/JLechtzin_Hualien_Taiwan_Typhoon_Risk.pdf" target="_blank" rel="noopener">View my presentation</a>
+            </div>
+          </aside>
+ 
+          <!-- The write-up. Copy a <section> block to add or remove headings. -->
+          <div class="project-content">
+ 
+            <section class="project-section">
+              <h2>Overview</h2>
+              <p>
+                 This map shows vulnerability to damage from typhoons, calculated as a weighted sum of individual exposure and hazard indices, 
+                on a scale of 1 (lowest risk) to 10 (highest risk). Low risk is shown in green, while high risk areas are shown in red.
+              </p>
+              <p>
+                 The goal of this project was to identify the most vulnerable areas to damage from typhoon events, for 
+                 Hualien County, Taiwan. Hualien is located on the Eastern coast of the island and is particularly vulnerable 
+                 to typhoons, and has a history of hazards such as major landslides and flooding, both typhoon-related 
+                 and otherwise.
+              </p>
+              <p>
+                 My index uses weights for the exposure and hazard indicators determined through analytic hierarchy process calculation (AHP).
+                 From the result, indicator maps, and the AHP tables, it can be seen that in the current version of the map there is 
+                 a bias for slope, which should be corrected in future iterations.
+              </p>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Data</h2>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Datasets used">
+                    <table class="data-table">
+                        <thead>
+                        <tr>
+                            <th scope="col">Dataset</th>
+                            <th scope="col">Resolution/Type</th>
+                            <th scope="col">Source</th>
+                            <th scope="col">Link</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <th scope="row">OSM Layers</th>
+                            <td>Polygon</td>
+                            <td>Humanitarian Data Exchange (HDX)</td>
+                            <td><a href="https://data.humdata.org/group/twn" target="_blank" rel="noopener">https://data.humdata.org</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Global Land Cover (2020)</th>
+                            <td>10m Raster</td>
+                            <td>ESA Copernicus Land Monitoring Service</td>
+                            <td><a href="https://land.copernicus.eu/en/products/global-dynamic-land-cover" target="_blank" rel="noopener">https://land.copernicus.eu</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Copernicus DEM (Global Digital Surface Model, 2015)</th>
+                            <td>30m Raster</td>
+                            <td>ESA Copernicus Sentinel-2</td>
+                            <td><a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM" target="_blank" rel="noopener">https://dataspace.copernicus.eu</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Population Density (2020)</th>
+                            <td>1km Raster</td>
+                            <td>WorldPop</td>
+                            <td><a href="https://hub.worldpop.org/geodata/summary?id=45695" target="_blank" rel="noopener">https://hub.worldpop.org</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Rainfall Observations, 1981-2026</th>
+                            <td>0.05° Raster</td>
+                            <td>Climate Hazards Center UC Santa Barbara CHIRPS v3</td>
+                            <td><a href="https://www.chc.ucsb.edu/data/chirps3" target="_blank" rel="noopener">https://www.chc.ucsb.edu</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Taiwan Boundaries</th>
+                            <td>Polygon</td>
+                            <td>ArcGIS Online</td>
+                            <td><a href="https://www.arcgis.com/home/item.html?id=8f05357c95aa48828e93af09b669b3a6#overview" target="_blank" rel="noopener">https://www.arcgis.com</a></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    </div>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Methods</h2>
+              <figure class="project-figure">
+                    <a href="images/typhoon/methods.jpg" target="_blank" rel="noopener">
+                    <img src="images/typhoon/methods.jpg" alt="Methods flowchart">
+                    </a>
+                </figure>
+              <p>To create the index, I separated contributing factors into risk categories: exposure and hazard. Exposure variables like population, 
+                or distance from important infrastructure are related to how much harm can happen if typhoons events occur in a given location. Hazard 
+                variables are related to the risk or susceptibility of a given location to the typhoon events and related phenomena occur. 
+              </p>
+              <div class="carousel">
+                <div class="carousel-header">
+                  <p class="carousel-title">Analytic Hierarchy Process Weights</p>
+                  <div class="carousel-buttons" hidden>
+                    <button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous images">&larr;</button>
+                    <button class="carousel-btn" type="button" data-dir="1" aria-label="Next images">&rarr;</button>
+                  </div>
+                </div>
+                <div class="carousel-track" tabindex="0" role="region" aria-label="AHP Weights">
+                  <!-- Each slide is one <figure> block. Copy it to add more, delete it to remove one. -->
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/ahp.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/ahp.jpg" alt="AHP table for exposure" loading="lazy">
+                    </a>
+                    <figcaption><strong>AHP Table for exposure variables</strong>CR: 0.008</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/ahp2.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/ahp2.jpg" alt="AHP table for hazards" loading="lazy">
+                    </a>
+                    <figcaption><strong>AHP Table for hazard variables</strong>CR: 0.054</figcaption>
+                  </figure>
+                </div>
+              </div>
+              <p>The weights were determined for each score separately, and AHP breakdown is shown on the tables above, with a consistency 
+                ratio of 0.008 for exposure, and 0.054 for hazard (0.1 is the maximum threshold assumed for consistency). Below is a gallery of maps 
+                for the exposure and hazard maps, and the individual indicators thatwere used to determine these scores.
+              </p>
+ 
+              <!-- ===== CAROUSEL ===== -->
+              <div class="carousel">
+                <div class="carousel-header">
+                  <p class="carousel-title">Exposure</p>
+                  <div class="carousel-buttons" hidden>
+                    <button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous images">&larr;</button>
+                    <button class="carousel-btn" type="button" data-dir="1" aria-label="Next images">&rarr;</button>
+                  </div>
+                </div>
+                <div class="carousel-track" tabindex="0" role="region" aria-label="Exposure images">
+                  <!-- Each slide is one <figure> block. Copy it to add more, delete it to remove one. -->
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/exposure.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/exposure.jpg" alt="Composite exposure map" loading="lazy">
+                    </a>
+                    <figcaption><strong>Exposure</strong>Composite map of exposure based on population and critical infrastructure</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/pop_dens.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/pop_dens.jpg" alt="Population density, 1km resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Population Density</strong>1km population density, from WorldPop</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/health_dist.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/health_dist.jpg" alt="Distance from healthcare facilities, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Healthcare Facilities</strong>30m distance from healthcare facilities, from OSM/Humanitarian Data Exchange</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/road_dist.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/road_dist.jpg" alt="Distance from roads, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Roads</strong>30m distance from roads, from OSM/Humanitarian Data Exchange</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/rail_dist.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/rail_dist.jpg" alt="Distance from rails, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Roads</strong>30m distance from rail infrastructure, from OSM/Humanitarian Data Exchange</figcaption>
+                  </figure>
+                </div>
+              </div>
+ 
+              <!-- ===== CAROUSEL ===== -->
+              <div class="carousel">
+                <div class="carousel-header">
+                  <p class="carousel-title">Hazards</p>
+                  <div class="carousel-buttons" hidden>
+                    <button class="carousel-btn" type="button" data-dir="-1" aria-label="Previous images">&larr;</button>
+                    <button class="carousel-btn" type="button" data-dir="1" aria-label="Next images">&rarr;</button>
+                  </div>
+                </div>
+                <div class="carousel-track" tabindex="0" role="region" aria-label="Hazard images">
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/hazard.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/hazard.jpg" alt="Composite hazard map" loading="lazy">
+                    </a>
+                    <figcaption><strong>Hazards</strong>Composite map of hazard indicators</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/rainfall.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/rainfall.jpg" alt="Average maximum rainfall, 0.05deg" loading="lazy">
+                    </a>
+                    <figcaption><strong>Rainfall</strong>Average maximum daily rainfall from 1981-2026 in typhoon season (Aug.-Oct.), from CHIRPS</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/slope.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/slope.jpg" alt="Slope, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Slope</strong>30m slope, from ESA Copernicus DEM</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/elevation.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/elevation.jpg" alt="Elevation, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Elevation</strong>30m elevation, from ESA Copernicus DEM</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/landcov.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/landcov.jpg" alt="Land cover categories, 10m" loading="lazy">
+                    </a>
+                    <figcaption><strong>Elevation</strong>10m categorical land cover map, from ESA LCCCI</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/coast.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/coast.jpg" alt="Distance from coastline, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Coastline</strong>30m distance from coastline, from OSM/Humanitarian Data Exchange</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/rivers.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/rivers.jpg" alt="Distance from rivers and lakes, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Elevation</strong>30m distance from rivers and lakes, from OSM/Humanitarian Data Exchange</figcaption>
+                  </figure>
+                  <figure class="carousel-slide">
+                    <a href="images/typhoon/tracks.jpg" target="_blank" rel="noopener">
+                      <img src="images/typhoon/tracks.jpg" alt="Historical typhoon track density/maximum wind speed, 30m resolution" loading="lazy">
+                    </a>
+                    <figcaption><strong>Typhoon Tracks</strong>30m typhoon track density x maximum wind speed in knots, from NOAA IBTrACS</figcaption>
+                  </figure>
+                </div>
+              </div>
+            </section>
+ 
+          </div><!-- end project-content -->
+          </div><!-- end project-main -->
+ 
+        </div><!-- end project-layout -->
+ 
+ 
+        <!-- ========== BOTTOM NAVIGATION ========== -->
+        <nav class="project-nav" aria-label="Project navigation">
+          <a href="index.html#projects">&larr; Back to all projects</a>
+          <!-- Link to your next project's page once it exists -->
+          <a href="nyc_walking.html">Next project &rarr;</a>
+        </nav>
+ 
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Josh Lechtzin.</p>
+      </div>
+    </footer>
+    <script src="carousel.js" defer></script>
+    <script src="lightbox.js" defer></script>
+  </body>
+  </html>

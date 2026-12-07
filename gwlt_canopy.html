@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Josh Lechtzin | Honor's Thesis: Tree Canopy Change</title>
+    <meta name="description" content="Details about my honor's thesis on tree canopy change and land trust conservation.">
+
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon from https://icons.getbootstrap.com/icons/pin-map-fill/ -->
+    <link rel="icon" type="image/svg+xml" href="images/pin-map-fill.svg">
+  </head>
+
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="site-header">
+      <nav class="nav" aria-label="Main">
+        <a class="nav-brand" href="index.html#home">Josh Lechtzin</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#projects">Portfolio</a></li>
+          <li><a href="index.html#resume">About Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article class="section project-page">
+        <div class="container">
+ 
+        <!-- ========== TITLE BLOCK ========== -->
+        <header class="project-header">
+          <a class="back-link" href="index.html#projects">&larr; All projects</a>
+          <h1 class="project-title">Assessing Tree Canopy Change with Greater Worcester Land Trust Parcels in Worcester County, Massachusetts</h1>
+          <p class="lead">
+            Undergraduate honor's thesis on tree canopy change and the efficiency of land trust conservation.
+          </p>
+        </header>
+ 
+        <!-- ========== DESCRIPTION + FACTS ========== -->
+        <div class="project-layout project-layout-portrait">
+ 
+          <!-- ========== MAIN MAP ========== -->
+          <figure class="project-figure project-figure-lead">
+            <a href="images/thesis_cov.jpg" target="_blank" rel="noopener">
+              <img src="images/thesis_cov.jpg" alt="Map of Worcester County with areas of gain, loss highlighted and protected properties">
+            </a>
+            <figcaption>Map of Worcester County, MA, showing areas of net forest gain or loss between 2000-2023 (30m), with properties protected by the Greater Worcester 
+                Land Trust in yellow.
+            </figcaption>
+          </figure>
+ 
+          <div class="project-main">
+ 
+          <!-- Quick facts -->
+          <aside class="project-sidebar" aria-label="Project details">
+            <dl class="fact-list">
+              <div><dt>Course</dt><dd>Undergraduate Honor's Thesis, Clark University</dd></div>
+              <div><dt>Year</dt><dd>2026</dd></div>
+              <div><dt>Location</dt><dd>Worcester County, Massachusetts, USA</dd></div>
+              <div><dt>Software</dt><dd>Google Earth Engine, Microsoft Excel, ArcGIS Pro</dd></div>
+            </dl>
+            <div class="project-links">
+              <a class="button" href="files/GWLT_Thesis_Lechtzin.pdf" target="_blank" rel="noopener">See the full document</a>
+            </div>
+          </aside>
+ 
+          <div class="project-content">
+ 
+            <section class="project-section">
+              <h2>Overview</h2>
+              <p>
+                 The goal of this project was to determine the protective capability of Greater Worcester Land Trust (GWLT) parcels, and explore forest loss statistics 
+                 in their properties. My research questions were: 
+              </p>
+              <ol style="padding-left:30px">
+                <li>What is the relationship between GWLT protected areas and tree canopy change between 2000 and 2023 in Worcester County, Massachusetts?</li>
+                <li>How does canopy change in GWLT land compare with canopy change in unprotected areas?</li>
+                <li>How effective are GWLT protected areas in conserving forest canopy cover?</li>
+              </ol>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Data</h2>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Datasets used">
+                    <table class="data-table">
+                        <thead>
+                        <tr>
+                            <th scope="col">Dataset</th>
+                            <th scope="col">Resolution/Type</th>
+                            <th scope="col">Source</th>
+                            <th scope="col">Link</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <th scope="row">Hansen et al. Global Forest Change</th>
+                            <td>30m</td>
+                            <td>UMD GLAD</td>
+                            <td><a href="https://glad.earthengine.app/view/global-forest-change" target="_blank" rel="noopener">https://glad.earthengine.app</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Worcester Municipal Boundaries</th>
+                            <td>Polygon</td>
+                            <td>MassGIS</td>
+                            <td><a href="https://www.mass.gov/info-details/massgis-data-municipalities" target="_blank" rel="noopener">https://www.mass.gov</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">GWLT Parcels</th>
+                            <td>Polygon</td>
+                            <td>Greater Worcester Land Trust</td>
+                            <td><a></a></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    </div>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Methods</h2>
+              <p>
+                
+              </p>
+            </section>
+ 
+          </div><!-- end project-content -->
+          </div><!-- end project-main -->
+ 
+        </div><!-- end project-layout -->
+ 
+ 
+        <!-- ========== BOTTOM NAVIGATION ========== -->
+        <nav class="project-nav" aria-label="Project navigation">
+          <a href="index.html#projects">&larr; Back to all projects</a>
+          <!-- Link to your next project's page once it exists -->
+          <a href="index.html#projects">Next project &rarr;</a>
+        </nav>
+ 
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Josh Lechtzin.</p>
+      </div>
+    </footer>
+    <script src="carousel.js" defer></script>
+    <script src="lightbox.js" defer></script>
+  </body>
+  </html>

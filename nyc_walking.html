@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Josh Lechtzin | NYC Subway Walking Distance Map</title>
+    <meta name="description" content="Details about my map of walking distance to subway stops for New York City, USA.">
+
+    
+    <link rel="stylesheet" href="styles.css">
+    <!-- Favicon from https://icons.getbootstrap.com/icons/pin-map-fill/ -->
+    <link rel="icon" type="image/svg+xml" href="images/pin-map-fill.svg">
+  </head>
+
+  <body>
+    <!-- ========== NAVIGATION ========== -->
+    <header class="site-header">
+      <nav class="nav" aria-label="Main">
+        <a class="nav-brand" href="index.html#home">Josh Lechtzin</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#projects">Portfolio</a></li>
+          <li><a href="index.html#resume">About Me</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <article class="section project-page">
+        <div class="container">
+ 
+        <!-- ========== TITLE BLOCK ========== -->
+        <header class="project-header">
+          <a class="back-link" href="index.html#projects">&larr; All projects</a>
+          <h1 class="project-title">NYC Subway Walking Distance</h1>
+          <p class="lead">
+            A map of streets in New York City visualizing access to MTA subway stops.
+          </p>
+        </header>
+ 
+        <!-- ========== DESCRIPTION + FACTS ========== -->
+        <div class="project-layout project-layout-portrait">
+ 
+          <!-- ========== MAIN MAP ========== -->
+          <figure class="project-figure project-figure-lead">
+            <a href="images/nyc_walking.png" target="_blank" rel="noopener">
+              <img src="images/nyc_walking.png" alt="Map of NYC with walking time to the nearest subway station for each block">
+            </a>
+            <figcaption>Walking time to the nearest subway station for each block on NYC streets, with categories of under 5, under 10, 
+                and over 10 minute walks.
+            </figcaption>
+          </figure>
+ 
+          <div class="project-main">
+ 
+          <!-- Quick facts -->
+          <aside class="project-sidebar" aria-label="Project details">
+            <dl class="fact-list">
+              <div><dt>Course</dt><dd>Introduction to GIS, Clark University</dd></div>
+              <div><dt>Year</dt><dd>2022</dd></div>
+              <div><dt>Location</dt><dd>New York City, USA</dd></div>
+              <div><dt>Software</dt><dd>ArcGIS Pro</dd></div>
+            </dl>
+          </aside>
+ 
+          <div class="project-content">
+ 
+            <section class="project-section">
+              <h2>Overview</h2>
+              <p>
+                 This map visualizes the distance from each block in New York City to its nearest subway station, measured in walking time up to 5, 10, and over 10 minutes.
+              </p>
+              <p>
+                 The goal of this project was to find and draw attention to the areas in the city with the least access to public transportation via the subway, while a 
+                 secondary goal was to show subway riders in every part of the city their relative access to the subway.
+              </p>
+              <p>
+                 The underlying data behind the walking time calculation is actually flat distance in miles, under the assumption of a walking speed of 3 mph.
+              </p>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Data</h2>
+              <div class="table-wrap" tabindex="0" role="region" aria-label="Datasets used">
+                    <table class="data-table">
+                        <thead>
+                        <tr>
+                            <th scope="col">Dataset</th>
+                            <th scope="col">Type</th>
+                            <th scope="col">Source</th>
+                            <th scope="col">Link</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <th scope="row">MTA Subway Stations</th>
+                            <td>Point</td>
+                            <td>DATA.NY.GOV</td>
+                            <td><a href="https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f/about_data" target="_blank" rel="noopener">https://data.ny.gov</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">NYC Street Centerline</th>
+                            <td>Line</td>
+                            <td>NYC Open Data</td>
+                            <td><a href="https://data.cityofnewyork.us/City-Government/Centerline/inkn-q76z/about_data" target="_blank" rel="noopener">https://data.cityofnewyork.us</a></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    </div>
+            </section>
+ 
+            <section class="project-section">
+              <h2>Methods</h2>
+              <p>To make this map, I assigned each street a distance based on its proximity to the nearest subway and then created three distance categories:
+                0.25 miles, 0.5 miles, and anything greater than 0.5 miles. Assuming a walking speed to best fit people of many different abilities at 3mph, those 
+                categories translate to within 5 minutes, within 10 minutes, and further than 10 minutes.
+              </p>
+              <p>I used the light grey ESRI basemap to minimize attention to anything besides the streets. Due to the visual complexity of every road in the city, all other
+                features were kept as simple as possible.
+
+              </p>
+            </section>
+ 
+          </div><!-- end project-content -->
+          </div><!-- end project-main -->
+ 
+        </div><!-- end project-layout -->
+ 
+ 
+        <!-- ========== BOTTOM NAVIGATION ========== -->
+        <nav class="project-nav" aria-label="Project navigation">
+          <a href="index.html#projects">&larr; Back to all projects</a>
+          <!-- Link to your next project's page once it exists -->
+          <a href="gwlt_canopy.html">Next project &rarr;</a>
+        </nav>
+ 
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Josh Lechtzin.</p>
+      </div>
+    </footer>
+    <script src="carousel.js" defer></script>
+    <script src="lightbox.js" defer></script>
+  </body>
+  </html>
